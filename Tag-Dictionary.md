@@ -5,9 +5,11 @@ The following block of code can be looked at as a tag reference. Your Json Confi
 Globals.TagDict = {
   Null = "NULL_00000000-0000-0000-0000-000000000000",
   Avatar = "AVATAR_306b9b05-1057-4770-aa17-01af21acd650",
+
   -- Forced Tags
   Baldurian = "BALDURIAN_f15e9b0d-676c-4f52-9abf-365cff89ef0f",
   Illithid = "ILLITHID_1eec74e8-3673-4500-abec-57b7ed8469ed",
+
   -- Race Metatags
   Underdark = "UNDERDARK_60f6b464-752f-4970-a855-f729565b5e07",
   ReallyUnderdark = "REALLY_UNDERDARK_2d0a73b9-f113-4d35-bdee-a31ab9163d74",
@@ -17,10 +19,12 @@ Globals.TagDict = {
   ReallyRare = "REALLY_RARE_987a41e3-2482-4c74-8c30-f3843cfdb7f3",
   Beastial = "BESTIAL_92aae5aa-4595-4f1c-96d2-9e2499d35c6f",
   ReallyBeastial = "REALLY_BESTIAL_1029b3e3-3ff0-4d73-b4ed-79b622cad4f9",
+
   -- Alignments
   Evil = "ALIGN_EVIL_6d08632e-0300-4587-80b9-8e411b0efb3b",
   Good = "ALIGN_GOOD_34064d50-38fe-44e4-aaed-129ac3b44933",
   Neutral = "ALIGN_NEUTRAL_c1ff8a7f-c430-4671-bc4e-098f874ae302",
+
   -- Deities and their Clerics/Paladins
   Bane = "BANE_494bddcf-9325-4883-a937-817fbdf11161",
   BaneCleric = "CLERIC_BANE_178016d5-e3d3-44bd-8aa5-6ac3d1c61e6c",
@@ -103,6 +107,7 @@ Globals.TagDict = {
   Tiamat = "TIAMAT_328683c2-8785-4b71-b128-7cec90df0abe",
   TiamatCleric = "CLERIC_TIAMAT_4cd1c7f7-7a8c-421a-87dc-687c4eefd683",
   TiamatPaladin = "PALADIN_TIAMAT_70be60f2-016d-40e5-b944-81b8868c3af9",
+
   -- Classes
   Barbarian = "BARBARIAN_02913f9a-f696-40cf-acdf-32032afab32c",
   Bard = "BARD_d93434bd-6b71-4789-b128-ee24156057cc",
@@ -116,6 +121,7 @@ Globals.TagDict = {
   Sorcerer = "SORCERER_18266c0b-efbc-4c80-8784-ada4a37218d7",
   Wizard = "WIZARD_6fe3ae27-dc6c-4fc9-9245-710c790c396c",
   Warlock = "WARLOCK_5804f55a-93f7-4281-9512-8d548a9e2a22",
+
   -- Backgrounds
   Charlatan = "CHARLATAN_07925e5b-af3d-4743-a565-b9fee04c24ac",
   Criminal = "CRIMINAL_74ed9de3-fff5-419a-949b-18bd5e17944e",
@@ -131,6 +137,7 @@ Globals.TagDict = {
   Acolyte = "ACOLYTE_906d1961-e9c6-4170-b775-62797a0efe1c",
   GuildArtisan = "GUILD_ARTISAN_baf9fb0e-f535-40a0-bb78-3ec289d84e66",
   Sailor = "SAILOR_3f4cfd9e-cc97-4fd9-ae7a-21f2948fd1b0",
+
   -- Race Tags
   Human = "HUMAN_69fd1443-7686-4ca9-9516-72ec0b9d94d7",
   ReallyHuman = "REALLY_HUMAN_8e288154-e7ca-4277-b2df-e61639b1cce8",
@@ -196,6 +203,7 @@ Globals.TagDict = {
   ReallyGenasi = "REALLY_GENASI_aa68eccb-7875-436f-881e-c3775eee37f6",
   DisplacerBeast = "DISPLACER_BEAST_ba107054-6d0a-45de-93bc-06d72d4feeb3",
   ReallyDisplacerBeast = "REALLY_DISPLACER_BEAST_8fac3253-331c-4b9f-95fb-e2196fd1bc8d",
+
   -- Origins
   ReallyMinsc = "REALLY_MINSC_aeb694fc-83fb-452d-819a-b97ba442dc42",
   ReallyHalsin = "REALLY_HALSIN_9b8709f9-8d2a-4b4e-a465-8505c561d7f5",
@@ -208,6 +216,7 @@ Globals.TagDict = {
   ReallyWyll = "REALLY_WYLL_5f40def5-d3ec-4698-a367-01a339888956",
   DarkUrge = "DARK_URGE_fe825e69-1569-471f-9b3f-28fd3b929683",
   ReallyDarkUrge = "REALLY_DARK_URGE_cd611d7d-b67d-42b4-a75c-a0c6091ef8a2",
+
   -- Creatures
   Humanoid = "HUMANOID_7fbed0d4-cabc-4a9d-804e-12ca6088a0a8",
   Undead = "UNDEAD_33c625aa-6982-4c27-904f-e47029a9b140",
