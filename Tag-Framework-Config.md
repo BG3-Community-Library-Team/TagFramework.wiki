@@ -2,6 +2,7 @@
 Whether you're adding new Races, or new exclusion tags or meta tags for existing races, you'll need to supply a `TagFrameworkConfig.json` file. This file is what allows Tag Framework to register these tags into the game. A [Sample Config](https://github.com/BG3-Community-Library-Team/TagFramework/blob/main/TagFrameworkConfig.sample.json) is provided in the repo.
 
 Your file will look something like this:
+In `Mods/ModName/ScriptExtender/TagFrameworkConfig.json`:
 ```json
 {
   "FileVersion": 1,
