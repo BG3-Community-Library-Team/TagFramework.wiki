@@ -1,7 +1,7 @@
 ## Mod Set-Up
 First thing's first, we need to set up our mod. Chances are, by the time you're looking Tag Framework, you have your mod set-up already, but you'll want to ensure you have these files:
 1. Relevant REALLY tags.
-2. Any desired custom Meta tags`
+2. Any desired custom Meta tags
 
 Both of these would live under `Public/ModName/Tags/uuid.lsx` (replacing `uuid` with the UUID value for the tag), and would look like a regular tag. 
 
